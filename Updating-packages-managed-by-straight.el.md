@@ -1,5 +1,8 @@
 - Backup the straight lockfile: `mv ~/.emacs.d/straight.lockfile.el ~/.emacs.d/straight.lockfile.el.$(date +%Y-%m-%d).bak`
 - Pull the latest version of the package repos: `straight-pull-all`
+- Delete package caches:
+  - `rm -rf ~/.emacs.d/eln-cache`
+  - `find ~/.emacs.d/ -name "*.elc" -type f -delete`
 - Restart emacs, let it build everything, fix issues
 - Freeze the new versions `straight-freeze-versions`
 
